@@ -1,0 +1,27 @@
+{
+    "agents": [
+        "claude_code",
+        "opencode",
+        "gemini",
+        "codex"
+    ],
+    "guidelines": true,
+    "herd_mcp": false,
+    "mcp": true,
+    "packages": [
+        "laravel/fortify",
+        "spatie/laravel-permission",
+        "laravel/socialite",
+        "livewire/volt"
+    ],
+    "sail": false,
+    "skills": [
+        "fluxui-development",
+        "volt-development",
+        "pest-testing",
+        "tailwindcss-development",
+        "fortify-development",
+        "socialite-development",
+        "laravel-permission-development"
+    ]
+}
