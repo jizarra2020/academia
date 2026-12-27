@@ -1,3 +1,4 @@
 - instalacion de la aplicacion
 - git hub configuracion
 - crweacion de control de versiones 
+- hola mundo version 2
